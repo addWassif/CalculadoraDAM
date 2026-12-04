@@ -1,0 +1,25 @@
+
+git merge
+
+Une los cambios de una rama dentro de la rama actual.
+
+
+git pull
+
+Descarga los commits nuevos del remoto y los fusiona en la rama en la que estás.
+
+
+git fetch
+
+Consulta el remoto y descarga los commits nuevos, pero los deja aparte, en la copia
+
+
+git push
+
+Sube al remoto los commits que tienes en local y que el remoto aún no tiene
+
+
+
+git clone
+
+Descarga una copia completa de un repositorio remoto
