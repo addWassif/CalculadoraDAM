@@ -1,18 +1,37 @@
-package Programación.Java;
 
 import java.util.Scanner;
 
 public class Calculadora {
-    public static void main(String []args){
+
+
+
+
+
+
+    public double sumar(){
         Scanner lector = new Scanner(System.in);
 
         System.out.println("Introduce el primer numero de la suma");
-        int a = lector.nextInt();
+        double a = lector.nextInt();
         System.out.println("Introduce el segundo numero de la suma");
-        int b = lector.nextInt();
+        double b = lector.nextInt();
 
-        System.out.println(a + "+" + b + "=" + a+b);
-
-
+        double resultado = a + b;
+        return resultado;
     }
+
+    
+    public double resta(){
+        Scanner lector = new Scanner(System.in);
+
+        System.out.println("Introduce el primer numero de la suma");
+        double a = lector.nextInt();
+        System.out.println("Introduce el segundo numero de la suma");
+        double b = lector.nextInt();
+
+        double resultado = a - b;
+        return resultado;
+    }
+
 }
+
