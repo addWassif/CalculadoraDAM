@@ -3,22 +3,24 @@ import java.util.Scanner;
 
 public class Calculadora {
 
+    public  static void main(String[]args){
 
 
 
+    }
+    public int sumar(int a, int b){
 
+        int resultado = a + b;
+        return resultado;    
+    }
 
-    public double sumar(){
-        Scanner lector = new Scanner(System.in);
-
-        System.out.println("Introduce el primer numero de la suma");
-        double a = lector.nextInt();
-        System.out.println("Introduce el segundo numero de la suma");
-        double b = lector.nextInt();
-
-        double resultado = a + b;
+     public int multiplicar(int a, int b){
+        int resultado=a * b;
         return resultado;
 
 
     }
+
 }
+
+
