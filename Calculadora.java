@@ -49,7 +49,7 @@ public class Calculadora {
         return resultado;
      }
 
-     public int dividir(int a, int b){
+     public static int dividir(int a, int b){
         int resultado= a/b;
         return resultado;
      }
@@ -65,7 +65,7 @@ public class Calculadora {
     
     public static double resta(int a, int b){
         double resultado = a - b;
-        return resultado;
+        return ;
     }
 
 
