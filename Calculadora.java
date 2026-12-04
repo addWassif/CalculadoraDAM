@@ -6,12 +6,6 @@ public class Calculadora {
         
     }
 
-    public  static void main(String[]args){
-
-
-
-    }
- 
 
      public int multiplicar(int a, int b){
         int resultado=a * b;
