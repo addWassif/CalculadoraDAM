@@ -31,7 +31,9 @@ public class Calculadora {
             case "*":
                 System.out.println("Resultado: " + multiplicar(a, b));
                 break;
-
+            case "/":
+                System.out.println("Resultado: " + dividir(a, b));
+                break;
                 default:
                 System.out.println("Operación no válida");
                 break;
@@ -44,6 +46,11 @@ public class Calculadora {
 
      public static int multiplicar(int a, int b){
         int resultado=a * b;
+        return resultado;
+     }
+
+     public int dividir(int a, int b){
+        int resultado= a/b;
         return resultado;
      }
 
